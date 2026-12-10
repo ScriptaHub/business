@@ -1190,7 +1190,8 @@
       ],
       "reviewedOn": "2026-10-08",
       "method": "source-grounded editorial selection"
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

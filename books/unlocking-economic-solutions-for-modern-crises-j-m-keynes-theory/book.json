@@ -1198,7 +1198,8 @@
         "ability of markets to coordinate recovery"
       ]
     },
-    "keywordSourceHash": "027c97a65b20fd42132d7b674e58c69c5cd5d45e1fcb6b0268c17ddb960f3ef3"
+    "keywordSourceHash": "027c97a65b20fd42132d7b674e58c69c5cd5d45e1fcb6b0268c17ddb960f3ef3",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

@@ -1184,7 +1184,8 @@
         "controlled distribution"
       ]
     },
-    "keywordSourceHash": "6a01eadc22f651bb150ee4db7801aa0e5dccabf1063b5982a28d70876a9c771b"
+    "keywordSourceHash": "6a01eadc22f651bb150ee4db7801aa0e5dccabf1063b5982a28d70876a9c771b",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

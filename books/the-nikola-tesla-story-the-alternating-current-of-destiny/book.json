@@ -1201,7 +1201,8 @@
       ],
       "method": "Editorial selection of electrical systems, inventions, life history and research limits from the complete short reader"
     },
-    "keywordSourceHash": "4483701b1f3e6f3b8cabe9a74d125543fbc91ac111442f1823d9702cfd2264ea"
+    "keywordSourceHash": "4483701b1f3e6f3b8cabe9a74d125543fbc91ac111442f1823d9702cfd2264ea",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

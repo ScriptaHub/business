@@ -1091,7 +1091,8 @@
       "edition": "edition-1",
       "durationMs": 79538,
       "status": "preview"
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

@@ -1198,7 +1198,8 @@
       ],
       "method": "Editorial selection of source-grounded search concepts from the English ten-minute reader: supply and demand, equilibrium, value, business and public policy"
     },
-    "keywordSourceHash": "350f99518c28efc58c1ef6616881db7ab4044b07f0a1ac12875a156b6c8abdfc"
+    "keywordSourceHash": "350f99518c28efc58c1ef6616881db7ab4044b07f0a1ac12875a156b6c8abdfc",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

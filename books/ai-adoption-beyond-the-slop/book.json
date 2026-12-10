@@ -1093,7 +1093,8 @@
       "durationMs": 65865,
       "status": "preview"
     },
-    "releasePolicy": "en-ro-on-request"
+    "releasePolicy": "en-ro-on-request",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

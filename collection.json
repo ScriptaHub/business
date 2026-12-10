@@ -6,97 +6,97 @@
       "title": "AI Adoption Beyond the Slop",
       "id": "bk-756d50ae3fc14da1",
       "path": "books/ai-adoption-beyond-the-slop/book.json",
-      "sha256": "d353ad5d4a1c4b677f48c69b572eea219610590c471e82255dae808711eb8be8"
+      "sha256": "01158b071abbf803ef3561b99e0f1e2fe4ca16a24c5018279323fcd39bc72097"
     },
     {
       "title": "Anti-Smoothing: Clients, Markets, and Business Model",
       "id": "bk-7b4afeb316094dcf",
       "path": "books/anti-smoothing-clients-markets-and-business-model/book.json",
-      "sha256": "6c862a67e99e04fcc42c1862ff123ac1a1a6ec819a56bf11e0d97427a38eea25"
+      "sha256": "fbfbd1f4feabb73247f688327c1f7ca02304a814eaf1c1e48cf5930c353b4348"
     },
     {
       "title": "Artificial Impossibility",
       "id": "bk-ff85e7259f32439c",
       "path": "books/artificial-impossibility/book.json",
-      "sha256": "860a2c9bb9ecd28bb6d5de09c88fcef3385695c94d38dc40ad4ba111f52c07ba"
+      "sha256": "05f1131bec5ff4ecdd3919b1e331416f77a541b83b49559f373b6b6762434e69"
     },
     {
       "title": "Aspirin, Viagra, and Coffins",
       "id": "bk-9a2dd3c2a55341db",
       "path": "books/aspirin-viagra-and-coffins/book.json",
-      "sha256": "49859e48eb6db52a2d80411e96388e001029ce86a009915213dd04e563e566b0"
+      "sha256": "4584b2990e8636422ab278a7f001f1e9bd263e23889267c360b9aa8bbd1d4309"
     },
     {
       "title": "Can’t See the Forest for the Trees",
       "id": "bk-64b470d550bb47a1",
       "path": "books/cant-see-the-forest-for-the-trees/book.json",
-      "sha256": "06fbd01825db8ea77d6002e0f066ad60ff717dcaf2b5c4d1bea0335a43e0562e"
+      "sha256": "b538f524d876335660d8ed48e711d46224adace7d46207a32523293a0c316353"
     },
     {
       "title": "Investing in an AI-Dominated Economy",
       "id": "bk-c1c3c9e00d4c4d09",
       "path": "books/investing-in-an-ai-dominated-economy/book.json",
-      "sha256": "011b6c29692f46f4418866e453e7c124cb1280c67eaa5d053d6476aa4a877569"
+      "sha256": "fd3f3ba9d48d9e9cdd58f52387676a90fa7a872132646582b414ccf6afd9ce0f"
     },
     {
       "title": "Marx’s Lessons on Capitalism",
       "id": "bk-c1518f3f67174bf3",
       "path": "books/marxs-lessons-on-capitalism/book.json",
-      "sha256": "f960ec1148f4eea7a8d5426ff929e9da3f97a0ac888c117cfd80746253f6f12b"
+      "sha256": "4935dc0a06067b067f7d2e3e86302689378946f1d814bcada8f24cceb3a443b7"
     },
     {
       "title": "Mastering Economic Principles with Marshall’s Wisdom",
       "id": "bk-ddc13e8124bc4a06",
       "path": "books/mastering-economic-principles-with-marshalls-wisdom/book.json",
-      "sha256": "d796dc00bc0e89a6006375834b8def6425363a659b4d8ba4b7d0c4c72596d2b0"
+      "sha256": "4bed1d8c37b57d6192be1e8e974a804db774e4830d33970d3624f40efa852d44"
     },
     {
       "title": "Metacult",
       "id": "bk-96a7b4595ce6486c",
       "path": "books/metacult/book.json",
-      "sha256": "3b1716049dcbf7607a5fc9798cc6437d6ac0de290ad81c216f9842161d6113c9"
+      "sha256": "126644a5ab30a589f5fdbe8115899a8b6fb94536766f9c7583ce6dee53b1e585"
     },
     {
       "title": "Money Printing Paradox: The Banking Mystery",
       "id": "bk-0d381525fb8b472b",
       "path": "books/money-printing-paradox-the-banking-mystery/book.json",
-      "sha256": "3fee52f124d7f2afae2c3a38eddd21f80ef25b84a5ff81ec23fb678a18e58070"
+      "sha256": "352abfec0dfd1e5cae996983dcdbeff588fd6c0b4d8587e8529c7649d0ae5540"
     },
     {
       "title": "The Founder Lottery",
       "id": "bk-c2659b81c61f4ed8",
       "path": "books/the-founder-lottery/book.json",
-      "sha256": "04ec65a1cc155ae4b8e6a7a11d255ee8717302bfc413121eefcf72dfcc4360f0"
+      "sha256": "3f31ee6404e17cfbec6b305f74df3882fce7c8260c7b5167a18e8be468ff8c3a"
     },
     {
       "title": "The Life of Elon Musk: From Roots to Rockets",
       "id": "bk-e3be014035af4968",
       "path": "books/the-life-of-elon-musk-from-roots-to-rockets/book.json",
-      "sha256": "1acc44c1f07b4283c0b02d044cf3c724ada1c6eb0e1a0b1a7e3d5f9dd639256c"
+      "sha256": "486da59a12560342985378bf595bdbad1e3efc109dcdf13eda968ccd7618395b"
     },
     {
       "title": "The Network of Intent",
       "id": "bk-a87c1f383d604b53",
       "path": "books/the-network-of-intent/book.json",
-      "sha256": "52f9f22bcc56a87a15f70cf71ecfa54c44fe511879c447953f8990726d89eda5"
+      "sha256": "779a54bfc7b76f94d46bd9514994b2a9dc4d5bfb343db36b5029c455c9be961e"
     },
     {
       "title": "The Nikola Tesla Story: The Alternating Current of Destiny",
       "id": "bk-805cf35f7c4e4eda",
       "path": "books/the-nikola-tesla-story-the-alternating-current-of-destiny/book.json",
-      "sha256": "d5eed30654d8e05b61bace3951bc0a19c9a792cf2af46a8d06348ed0e626c04b"
+      "sha256": "a16487b7b0411733e8177261af6e6e2236d889692784cca3a598cbd90dca3ee6"
     },
     {
       "title": "Unlocking Economic Solutions for Modern Crises: J. M. Keynes’ Theory",
       "id": "bk-1f52200ad154485f",
       "path": "books/unlocking-economic-solutions-for-modern-crises-j-m-keynes-theory/book.json",
-      "sha256": "a3017cf5dd9d2575c09866a12f327f5a845a8503c1ee7e0b596135c63a8760e3"
+      "sha256": "76693c683e7e1944d0e98ec1ca6c47d7e824577fbd63532ff860e36be9e18e81"
     },
     {
       "title": "Was the 2008 Crash Planned for Bitcoin?",
       "id": "bk-0728ff38e3f94fe6",
       "path": "books/was-the-2008-crash-planned-for-bitcoin/book.json",
-      "sha256": "b1ab0376e1e5544f3f8aaa8900525ce8c3690de8d5627c414acd4e0200d7a04d"
+      "sha256": "68e464fe7ea90366c63a95d58f46f2f376e42f5cfc6298a93d8e0e73d6040f15"
     }
   ]
 }
